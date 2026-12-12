@@ -4,6 +4,13 @@ Real-world troubleshooting on personal Linux systems. I document the evidence, d
 
 ## Incident index
 
-- [001: Broadcom wireless failure following a kernel upgrade](incidents/001-broadcom-wifi-kernel-regression/README.md) — service restored; investigation open.
+| Incident | Status |
+| --- | --- |
+| [001: Broadcom wireless failure following a kernel upgrade](incidents/001-broadcom-wifi-kernel-regression/README.md) | Mitigated; awaiting vendor remediation |
 
-Network identifiers and personal details are omitted from published evidence.
+## Runbooks
+
+- [Linux wireless troubleshooting](runbooks/linux-wireless-troubleshooting.md)
+- [Kernel rollback](runbooks/kernel-rollback.md)
+
+Network identifiers and personal details are omitted from documented evidence. Repository publication remains subject to security review.
