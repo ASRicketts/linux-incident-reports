@@ -7,6 +7,7 @@ Real-world troubleshooting on personal Linux systems. I document the evidence, d
 | Incident | Status |
 | --- | --- |
 | [001: Broadcom wireless failure following a kernel upgrade](incidents/001-broadcom-wifi-kernel-regression/README.md) | Mitigated; awaiting vendor remediation |
+| [002: Chromium navigation stalls while waiting for KWallet initialization](incidents/002-chromium-kwallet-initialization/README.md) | Service restored; exact upstream trigger unverified |
 
 ## Runbooks
 
